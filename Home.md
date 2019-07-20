@@ -8,4 +8,6 @@ I hereby explained the list of the notebooks provided here:
 * [The Important Notes](https://nbviewer.jupyter.org/github/tsa97/notebook/blob/master/The%20Important%20Notes.ipynb), , is a place where do I put many notes
 * [Hello Notebook](https://nbviewer.jupyter.org/github/tsa97/notebook/blob/master/Hello%20Jupyter.ipynb), is a place where do I start
 
+Please convert the notebooks to a rendered version by using [nbviewer](http://nbviewer.ipython.org/)
+
 Hope this would be useful, at least for me
