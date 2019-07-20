@@ -10,6 +10,6 @@ I hereby explained the list of the notebooks provided here:
 
 Please convert the notebooks to a rendered version by using [nbviewer](http://nbviewer.ipython.org/) and if you want to export the notebook into a PDF format, please install python to your computer, `pip install jupyter` as descripted in [this Jupyter Documentation.](https://jupyter.readthedocs.io/en/latest/install.html) Then, open the command prompt and insert the  `pip install nbconvert` along with the Pandoc as shown in this [page.](https://nbconvert.readthedocs.io/en/latest/) If you are done with the process, the PDF option in the "File > Download As..." will be available in your jupyter notebook.
 
-Changing theme at jupyter notebook by clicking [this link.](https://stackoverflow.com/questions/46510192/how-to-change-the-theme-in-jupyter-notebook)
+Changing theme at jupyter notebook by clicking [this link.](https://stackoverflow.com/questions/46510192/how-to-change-the-theme-in-jupyter-notebook) Don't forget to apply this `jt -t onedork -fs 95 -altp -tfs 11 -nfs 115 -cellw 88% -T`.
 
 Hope this would be useful, at least for me
