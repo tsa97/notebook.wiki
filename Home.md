@@ -8,6 +8,6 @@ I hereby explained the list of the notebooks provided here:
 * [The Important Notes](https://nbviewer.jupyter.org/github/tsa97/notebook/blob/master/The%20Important%20Notes.ipynb), , is a place where do I put many notes
 * [Hello Notebook](https://nbviewer.jupyter.org/github/tsa97/notebook/blob/master/Hello%20Jupyter.ipynb), is a place where do I start
 
-Please convert the notebooks to a rendered version by using [nbviewer](http://nbviewer.ipython.org/) and if you want to export the notebook into a PDF format, please install python to your computer, `pip install jupyter` as descripted in [this Jupyter Documentation.](https://jupyter.readthedocs.io/en/latest/install.html)
+Please convert the notebooks to a rendered version by using [nbviewer](http://nbviewer.ipython.org/) and if you want to export the notebook into a PDF format, please install python to your computer, `pip install jupyter` as descripted in [this Jupyter Documentation.](https://jupyter.readthedocs.io/en/latest/install.html) Then, open the command prompt and install the nbconvert package and Pandoc as shown in this [page.](https://nbconvert.readthedocs.io/en/latest/)
 
 Hope this would be useful, at least for me
