@@ -6,6 +6,6 @@ I hereby explained the list of the notebooks provided here:
 
 * [Another Notebook](https://nbviewer.jupyter.org/github/tsa97/notebook/blob/master/Another%20Notebook.ipynb), is a place where do I start
 * [The Important Notes](https://nbviewer.jupyter.org/github/tsa97/notebook/blob/master/The%20Important%20Notes.ipynb), , is a place where do I put many notes
-*[Hello Notebook](https://nbviewer.jupyter.org/github/tsa97/notebook/blob/master/Hello%20Jupyter.ipynb), is a place where do I start
+* [Hello Notebook](https://nbviewer.jupyter.org/github/tsa97/notebook/blob/master/Hello%20Jupyter.ipynb), is a place where do I start
 
 Hope this would be useful, at least for me
